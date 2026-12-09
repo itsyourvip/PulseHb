@@ -48,18 +48,20 @@ Results are reported as mean ± standard deviation across five repetitions. Feat
 
 ## Code Availability
 
-The implementation is under preparation and will be made publicly available upon acceptance of the manuscript. Instructions for installation and usage will be added with the code release.
+The complete implementation, along with installation and usage instructions, will be made publicly available in this repository shortly.
 
 ## Citation
 
 If you find this work useful in your research, please cite the following paper. The citation below is provisional and will be updated with the final publication details.
 
 ```bibtex
-@unpublished{singh2026pulsehb,
-  title  = {Reading Hemoglobin from a Face: Interpretable Contactless Estimation via Remote Photoplethysmography},
-  author = {Singh, Vipendra and Saikia, Trishna and Gupta, Anup Kumar and Gupta, Puneet and Liljeberg, Pasi},
-  year   = {2026},
-  note   = {Manuscript submitted to Physiological Measurement}
+@article{10.1088/1361-6579/aecb13,
+  author  = {Singh, Vipendra and Saikia, Trishna and Gupta, Anup Kumar and Gupta, Puneet and Liljeberg, Pasi},
+  title   = {Reading hemoglobin from a face: interpretable contactless estimation via remote photoplethysmography},
+  journal = {Physiological Measurement},
+  year    = {2026},
+  doi     = {10.1088/1361-6579/aecb13},
+  url     = {https://doi.org/10.1088/1361-6579/aecb13}
 }
 ```
 
